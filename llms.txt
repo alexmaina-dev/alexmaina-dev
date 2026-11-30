@@ -22,15 +22,16 @@
 - **GitHub Repository**: [AlexMaina05/RosettaEdge (iOS/watchOS)](https://github.com/AlexMaina05/RosettaEdge)
 - **Core Innovations**:
   - *Zero-Cloud Privacy Paradigm:* 100% on-device processing and cryptographic storage via Apple Secure Enclave (Full GDPR Art. 9 & Art. 25 compliance).
-  - *Streaming SAX Engine:* Single-pass progressive XML parser with constant memory footprint O(d_max) (~4.2 MB RAM peak), immune to XML entity expansion attacks and OS Jetsam kills.
+  - *Streaming SAX Engine:* Single-pass progressive XML parser with constant memory footprint O(d_max) (~4.2 MB parser delta on standard payloads; 4.2–18.4 MB end-to-end), immune to XML entity expansion attacks and OS Jetsam kills.
   - *Identity Firewall:* Deterministic fuzzy demographic matching pipeline (Jaro-Winkler + Levenshtein, 1.8 ms latency) preventing accidental ingestion of family members' lab results.
   - *Dual Semantic Pathway:* Vital signs to Apple HealthKit with UCUM unit conversion; clinical lab chemistry preserved in local encrypted SwiftData vaults with full FHIR R4 fidelity.
 
 ## Core Technical Projects
-- [HP Fortress Hybrid Server](https://mainadev.me/#work): Windows Server 2025 Datacenter, Hyper-V virtualization, Storage Spaces ReFS pool, Tailscale mesh VPN, and automated cloud backup.
+- [HP Fortress Hybrid Server](https://alexmaina.dev/hp-fortress-homelab/): Windows Server 2025 Datacenter, Hyper-V virtualization, Storage Spaces ReFS pool, Tailscale mesh VPN, and automated cloud backup.
 - [RBAC Security Console](https://mainadev.me/#work): Role-based access control auditing and Entra ID governance tool implementing Least Privilege principles.
 - [Officina Control Tower](https://mainadev.me/#work): Automotive workflow tracker and fleet operations platform built with Next.js, TypeScript, and SQLite.
 - [Forge3D CAD](https://3d-model-tau-ebon.vercel.app/): In-browser parametric 3D CAD modeler built with TypeScript, Replicad, and OpenCascade WebAssembly for 3D printing.
+- [PII Redactor Lite](https://alexmaina.dev/pii-redactor-lite/): Client-side browser utility for deterministic masking of Italian and EU PII (Fiscal Code, IBAN, email, phone, IPv4) before pasting logs or documents into LLMs.
 
 ## Comprehensive Engineering Guides & Knowledge Base (21 Guides)
 All in-depth tutorials, system administration blueprints, and cloud security guides are indexed on the main engineering hub [alexmaina.dev/guide/](https://alexmaina.dev/guide/):
@@ -51,7 +52,7 @@ All in-depth tutorials, system administration blueprints, and cloud security gui
 14. [Zero-Risk Developer Sandbox Configuration](https://alexmaina.dev/configurazione-developer-zerorisk/): Sandboxed workstation architecture for M365 E5 dev tenants, hypervisor isolation, and BitLocker immunization.
 15. [Complete Modern Python Programming Guide (3.12+)](https://alexmaina.dev/guida_python/): From fundamentals to OOP, virtual environments, type annotations, and modern clean-code standards.
 16. [Cybersecurity & Privacy Hygiene Manual](https://alexmaina.dev/sicurezza/): Multi-Factor Authentication (MFA), Passkeys (FIDO2/WebAuthn), password managers, and endpoint hardening.
-17. [Containerized WordPress on QNAP NAS](https://alexmaina.dev/wordpress-su-nas/): Self-hosted WordPress with MariaDB/MySQL storage on local ReFS/ZFS pools.
+17. [Containerized WordPress on QNAP NAS](https://alexmaina.dev/wordpress-su-nas/): Self-hosted WordPress with MariaDB/MySQL storage on local ext4/ZFS NAS pools.
 18. [Static Site Architecture with GitHub Pages](https://alexmaina.dev/guida_sito/): Jamstack publishing, Web Vitals performance tuning, custom DNS, and automated CI/CD.
 19. [Modular JavaScript Calculator](https://alexmaina.dev/guida_calculator/): Reactive DOM UI, tokenized mathematical parser, and zero unsafe eval.
 20. [2D Pong Canvas Game in Vanilla JavaScript](https://alexmaina.dev/guida_pong/): 60 FPS update-render game loop, vector physics, and AABB collision detection.

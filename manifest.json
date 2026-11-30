@@ -1,8 +1,10 @@
 {
-  "name": "Alessandro Mainardi \u2014 Portfolio",
+  "name": "Alessandro Mainardi — Portfolio",
   "short_name": "MainaDev",
   "description": "Official English portfolio of Alessandro Mainardi: Software developer & Computer Engineering student at UniBo.",
+  "id": "/",
   "start_url": "/",
+  "lang": "en",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000000",
@@ -10,12 +12,14 @@
     {
       "src": "/assets/images/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "/assets/images/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

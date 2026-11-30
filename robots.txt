@@ -45,4 +45,3 @@ Sitemap: https://mainadev.me/sitemap.xml
 
 # LLM Context Standards (https://llmstxt.org/)
 # LLMs-Text: https://mainadev.me/llms.txt
-# Agentic-Discovery: https://mainadev.me/.well-known/ai-agent.json
