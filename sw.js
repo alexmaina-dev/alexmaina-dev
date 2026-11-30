@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mainadev-v2.0';
+﻿const CACHE_NAME = 'mainadev-v2.0';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
@@ -15,8 +15,7 @@ const ASSETS_TO_CACHE = [
   '/assets/images/hp-fortress.svg',
   '/assets/images/hp-fortress.webp',
   '/assets/images/rbac-console.webp',
-  '/assets/images/portfolio/officina.webp',
-  '/assets/images/portfolio/3d-model.webp',
+  '/assets/images/og-preview.webp',
   '/assets/images/icon-192.png',
   '/assets/images/icon-512.png'
 ];
